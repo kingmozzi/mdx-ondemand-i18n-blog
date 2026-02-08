@@ -1,0 +1,51 @@
+---
+published: true
+title: 'Untact Cycling'
+description: '...'
+date: '2026-01-20'
+startDate: '2020-09-15'
+endDate: '2020-12-08'
+status: done
+stack: ['C#', 'Unity', 'Raspberry Pi', 'Arduino', 'Firebase', 'Python']
+thumbnail: '/images/works/untactcycling.webp'
+url: https://example.com
+---
+
+## Overview
+
+This project was developed as a graduation project to support non-face-to-face exercise during the COVID-19 pandemic.
+The system collects cycling speed and heart rate data and visualizes them in Unity.
+
+## Background
+
+Based on expert advice emphasizing the importance of maintaining daily physical activity for mental health, this system was designed to visualize outdoor exercise data.
+
+## Problem
+
+A key challenge was to reliably transmit sensor data collected from hardware across multiple devices and environments, and to visualize it in near real time.
+
+## Role
+
+I was responsible for the data integration and processing logic across the overall system.
+
+## Solution
+
+I implemented programs on Arduino to measure speed and heart rate, and designed a data transmission flow that sends the collected data to Firebase via Raspberry Pi.
+Firebase was used as a lightweight backend to manage state data, allowing Unity to retrieve the data in a stable manner.
+In Unity, the retrieved data was linked to object properties to provide an intuitive visualization of the cycling state.
+
+## Result
+
+I successfully built an end-to-end data flow from hardware data collection to visualization, resulting in a system that allows users to intuitively understand their exercise status.
+
+## What I Learned
+
+Through this project, I gained experience in designing systems that integrate hardware and software, and learned the importance of considering data flow and communication in system development.
+
+# Tech Stack
+
+Hardware: Arduino, Raspberry Pi
+
+Backend: Firebase
+
+Visualization: Unity
